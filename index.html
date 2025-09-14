@@ -356,12 +356,16 @@
 
     <!-- Game Screen -->
     <div class="game-screen" id="gameScreen">
+
         <div class="game-header">
             <div class="score-display">
                 <div>Wins: <span id="winScore">0</span></div>
                 <div>Taboos: <span id="tabooScore">0</span></div>
             </div>
-            <div class="timer-display" id="timerDisplay">1:00</div>
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <div class="timer-display" id="timerDisplay">1:00</div>
+                <button class="game-btn" style="background: linear-gradient(45deg, #e2e8f0, #a0aec0); color: #2d3748; padding: 10px 18px; font-size: 16px; min-width: unset; box-shadow: none; border-radius: 18px;" onclick="endGame()">Termina partita</button>
+            </div>
         </div>
 
         <div class="card-container">
@@ -377,10 +381,10 @@
             </div>
         </div>
 
-        <div class="button-container">
-            <button class="game-btn win-btn" onclick="scoreWin()">✓ WIN</button>
-            <button class="game-btn taboo-btn" onclick="scoreTaboo()">✗ TABOO</button>
-        </div>
+      <div class="button-container">
+          <button class="game-btn win-btn" onclick="scoreWin()">✓ WIN</button>
+          <button class="game-btn taboo-btn" onclick="scoreTaboo()">✗ TABOO</button>
+      </div>
     </div>
 
     <!-- Results Screen -->
